@@ -1,0 +1,13 @@
+{
+  "name": "cinefind-servidor",
+  "version": "1.0.0",
+  "description": "Servidor backend do CineFind AI",
+  "main": "cinefind-servidor.js",
+  "scripts": {
+    "start": "node cinefind-servidor.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
